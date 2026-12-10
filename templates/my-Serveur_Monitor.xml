@@ -3,7 +3,7 @@
   <Name>Serveur_Monitor</Name>
   <Repository>ghcr.io/aumoste/serveur-monitor:latest</Repository>
   <Registry>https://github.com/aumoste/ServerMonitor</Registry>
-  <Network>aumoste</Network>
+  <Network>bridge</Network>
   <MyIP/>
   <Shell>sh</Shell>
   <Privileged>false</Privileged>
@@ -13,7 +13,7 @@
   <Category>Tools: Utilities</Category>
   <WebUI>http://[IP]:[PORT:8080]/admin</WebUI>
   <TemplateURL>https://raw.githubusercontent.com/aumoste/ServerMonitor-Templates/main/templates/my-Serveur_Monitor.xml</TemplateURL>
-  <Icon>https://raw.githubusercontent.com/aumoste/ServerMonitor-Templates/main/icons/servermonitor.png</Icon>
+  <Icon>https://raw.githubusercontent.com/aumoste/ServerMonitor-Templates/main/icon.svg</Icon>
   <ExtraParams/>
   <PostArgs/>
   <Config Name="Web UI" Target="" Default="" Mode="" Description="Page d'administration Serveur Monitor" Type="WebUI" Display="always" Required="false" Mask="false">http://[IP]:[PORT:8080]/admin</Config>
