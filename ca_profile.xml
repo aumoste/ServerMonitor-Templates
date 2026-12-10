@@ -1,0 +1,7 @@
+<?xml version="1.0"?>
+<CommunityApplications>
+  <Name>Serveur Monitor</Name>
+  <Profile>Serveur Monitor fournit un agent Docker pour superviser un serveur Unraid depuis l'application Android Serveur Monitor. Le dépôt contient les modèles d'installation Unraid. Le code source et les informations du projet sont disponibles dans le dépôt privé du mainteneur.</Profile>
+  <Icon>https://raw.githubusercontent.com/aumoste/ServerMonitor-Templates/main/icon.svg</Icon>
+  <WebPage>https://github.com/aumoste/ServerMonitor-Templates</WebPage>
+</CommunityApplications>
