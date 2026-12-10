@@ -13,7 +13,7 @@
   <Category>Network:Other</Category>
   <WebUI>http://[IP]:[PORT:8080]/admin</WebUI>
   <TemplateURL>https://raw.githubusercontent.com/aumoste/ServerMonitor-Templates/main/templates/my-ServeurMonitor.xml</TemplateURL>
-  <Icon>https://raw.githubusercontent.com/aumoste/ServerMonitor-Templates/main/servermonitor.png</Icon>
+  <Icon>https://raw.githubusercontent.com/aumoste/ServerMonitor-Templates/main/servermonitor.svg</Icon>
   <ExtraParams>--restart unless-stopped</ExtraParams>
   <PostArgs/>
   <CPUset/>
