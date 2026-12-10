@@ -1,0 +1,39 @@
+<?xml version="1.0"?>
+<Container version="2">
+  <Name>Serveur_Monitor</Name>
+  <Repository>ghcr.io/aumoste/serveur-monitor:latest</Repository>
+  <Registry>https://github.com/aumoste/ServerMonitor</Registry>
+  <Network>aumoste</Network>
+  <MyIP/>
+  <Shell>sh</Shell>
+  <Privileged>false</Privileged>
+  <Support>https://github.com/aumoste/ServerMonitor</Support>
+  <Project>https://github.com/aumoste/ServerMonitor</Project>
+  <Overview>Agent Serveur Monitor pour Unraid. Supervision système, stockage, capteurs et gestion Docker. Conserver impérativement le dossier /data lors des mises à jour.</Overview>
+  <Category>Tools: Utilities</Category>
+  <WebUI>http://[IP]:[PORT:8080]/admin</WebUI>
+  <TemplateURL>https://raw.githubusercontent.com/aumoste/ServerMonitor-Templates/main/templates/my-Serveur_Monitor.xml</TemplateURL>
+  <Icon>https://raw.githubusercontent.com/aumoste/ServerMonitor-Templates/main/icons/servermonitor.png</Icon>
+  <ExtraParams/>
+  <PostArgs/>
+  <Config Name="Web UI" Target="" Default="" Mode="" Description="Page d'administration Serveur Monitor" Type="WebUI" Display="always" Required="false" Mask="false">http://[IP]:[PORT:8080]/admin</Config>
+  <Config Name="Port Web" Target="8080" Default="8186" Mode="tcp" Description="Port HTTP de l'agent" Type="Port" Display="always" Required="true" Mask="false">8186</Config>
+  <Config Name="Données persistantes" Target="/data" Default="/mnt/user/appdata/ServeurMonitor/data" Mode="rw" Description="Base de données et associations. Ne pas supprimer lors des mises à jour." Type="Path" Display="always" Required="true" Mask="false">/mnt/user/appdata/ServeurMonitor/data</Config>
+  <Config Name="Données SMART" Target="/host-smart" Default="/mnt/user/appdata/ServeurMonitor/smart" Mode="ro" Description="Données SMART préparées pour l'agent" Type="Path" Display="advanced" Required="false" Mask="false">/mnt/user/appdata/ServeurMonitor/smart</Config>
+  <Config Name="Proc hôte" Target="/host/proc" Default="/proc" Mode="ro" Description="Informations système de l'hôte" Type="Path" Display="advanced" Required="true" Mask="false">/proc</Config>
+  <Config Name="Sys hôte" Target="/host/sys" Default="/sys" Mode="ro" Description="Informations matérielles de l'hôte" Type="Path" Display="advanced" Required="true" Mask="false">/sys</Config>
+  <Config Name="Hostname hôte" Target="/host/etc/hostname" Default="/etc/hostname" Mode="ro" Description="Nom de l'hôte Unraid" Type="Path" Display="advanced" Required="true" Mask="false">/etc/hostname</Config>
+  <Config Name="Docker socket" Target="/var/run/docker.sock" Default="/var/run/docker.sock" Mode="rw" Description="Accès à l'API Docker pour superviser et contrôler les conteneurs" Type="Path" Display="advanced" Required="true" Mask="false">/var/run/docker.sock</Config>
+  <Config Name="Fuseau horaire" Target="TZ" Default="Europe/Paris" Mode="" Description="Fuseau horaire" Type="Variable" Display="always" Required="true" Mask="false">Europe/Paris</Config>
+  <Config Name="Système hôte" Target="HOST_OS" Default="Unraid" Mode="" Description="Type de système hôte" Type="Variable" Display="advanced" Required="true" Mask="false">Unraid</Config>
+  <Config Name="Répertoire SMART" Target="SMART_DATA_DIR" Default="/host-smart" Mode="" Description="Chemin des données SMART dans le conteneur" Type="Variable" Display="advanced" Required="true" Mask="false">/host-smart</Config>
+  <Config Name="Répertoire données" Target="DATA_DIR" Default="/data" Mode="" Description="Chemin des données persistantes" Type="Variable" Display="advanced" Required="true" Mask="false">/data</Config>
+  <Config Name="Proc hôte" Target="HOST_PROC" Default="/host/proc" Mode="" Description="Chemin proc hôte" Type="Variable" Display="advanced" Required="true" Mask="false">/host/proc</Config>
+  <Config Name="Bloc sys hôte" Target="HOST_SYS_BLOCK" Default="/host/sys/block" Mode="" Description="Chemin des périphériques bloc" Type="Variable" Display="advanced" Required="true" Mask="false">/host/sys/block</Config>
+  <Config Name="CPU sys hôte" Target="HOST_SYS_CPU" Default="/host/sys/devices/system/cpu" Mode="" Description="Chemin des informations CPU" Type="Variable" Display="advanced" Required="true" Mask="false">/host/sys/devices/system/cpu</Config>
+  <Config Name="HWMON hôte" Target="HOST_HWMON" Default="/host/sys/class/hwmon" Mode="" Description="Chemin des capteurs matériels" Type="Variable" Display="advanced" Required="true" Mask="false">/host/sys/class/hwmon</Config>
+  <Config Name="Fichier hostname hôte" Target="HOST_HOSTNAME_FILE" Default="/host/etc/hostname" Mode="" Description="Fichier hostname monté" Type="Variable" Display="advanced" Required="true" Mask="false">/host/etc/hostname</Config>
+  <Config Name="Cache SMART" Target="SMART_CACHE_SECONDS" Default="30" Mode="" Description="Durée du cache SMART en secondes" Type="Variable" Display="advanced" Required="true" Mask="false">30</Config>
+  <Config Name="Utilisateur administrateur" Target="ADMIN_USERNAME" Default="admin" Mode="" Description="Identifiant de la page d'administration" Type="Variable" Display="always" Required="true" Mask="false">admin</Config>
+  <Config Name="Mot de passe administrateur" Target="ADMIN_PASSWORD" Default="" Mode="" Description="Choisir un mot de passe unique et robuste" Type="Variable" Display="always" Required="true" Mask="true"></Config>
+</Container>
