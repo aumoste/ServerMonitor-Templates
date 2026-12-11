@@ -10,7 +10,7 @@
   <Support>https://github.com/aumoste/ServerMonitor</Support>
   <Project>https://github.com/aumoste/ServerMonitor</Project>
   <Overview>Agent Serveur Monitor pour Unraid. Supervision système, stockage, capteurs et gestion Docker. Conserver impérativement le dossier /data lors des mises à jour.</Overview>
-  <Category>Tools: Utilities</Category>
+  <Category>Tools:Utilities</Category>
   <WebUI>http://[IP]:[PORT:8080]/admin</WebUI>
   <TemplateURL>https://raw.githubusercontent.com/aumoste/ServerMonitor-Templates/main/templates/my-Serveur_Monitor.xml</TemplateURL>
   <Icon>https://raw.githubusercontent.com/aumoste/ServerMonitor-Templates/main/icon.svg</Icon>
@@ -31,7 +31,7 @@
   <Config Name="Proc hôte" Target="HOST_PROC" Default="/host/proc" Mode="" Description="Chemin proc hôte" Type="Variable" Display="advanced" Required="true" Mask="false">/host/proc</Config>
   <Config Name="Bloc sys hôte" Target="HOST_SYS_BLOCK" Default="/host/sys/block" Mode="" Description="Chemin des périphériques bloc" Type="Variable" Display="advanced" Required="true" Mask="false">/host/sys/block</Config>
   <Config Name="CPU sys hôte" Target="HOST_SYS_CPU" Default="/host/sys/devices/system/cpu" Mode="" Description="Chemin des informations CPU" Type="Variable" Display="advanced" Required="true" Mask="false">/host/sys/devices/system/cpu</Config>
-  <Config Name="HWMON hôte" Target="HOST_HWMON" Default="/host/sys/class/hwmon" Mode="" Description="Chemin des capteurs matériels" Type="Variable" Display="advanced" Required="true" Mask="false">/host/sys/class/hwmon</Config>
+  <Config Name="HWMON hôte" Target="HWMON hôte" Default="/host/sys/class/hwmon" Mode="" Description="Chemin des capteurs matériels" Type="Variable" Display="advanced" Required="true" Mask="false">/host/sys/class/hwmon</Config>
   <Config Name="Fichier hostname hôte" Target="HOST_HOSTNAME_FILE" Default="/host/etc/hostname" Mode="" Description="Fichier hostname monté" Type="Variable" Display="advanced" Required="true" Mask="false">/host/etc/hostname</Config>
   <Config Name="Cache SMART" Target="SMART_CACHE_SECONDS" Default="30" Mode="" Description="Durée du cache SMART en secondes" Type="Variable" Display="advanced" Required="true" Mask="false">30</Config>
   <Config Name="Utilisateur administrateur" Target="ADMIN_USERNAME" Default="admin" Mode="" Description="Identifiant de la page d'administration" Type="Variable" Display="always" Required="true" Mask="false">admin</Config>
